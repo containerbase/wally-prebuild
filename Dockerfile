@@ -34,7 +34,7 @@ RUN install-containerbase
 RUN install-tool git v2.98.0
 
 # renovate: datasource=docker versioning=docker
-RUN install-tool rust 1.100.1
+RUN install-tool rust 1.101.0
 
 ENTRYPOINT [ "dumb-init", "--", "builder.sh" ]
 
